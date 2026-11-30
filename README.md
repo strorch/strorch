@@ -19,6 +19,6 @@
 
 ## GitHub Stats
 
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/strorch)](https://git.io/awesome-stats-card)
+[![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=strorch&theme=github)](https://github.com/strorch?tab=repositories)
 
 <p align="left"><i>Open to collaborations on backend, highload, and microservice-heavy projects.</i></p>
